@@ -14,7 +14,7 @@
 	"dependencies": {
 		"@companion-module/base": "~1.15.1",
 		"@microsoft/signalr": "^8.0.7",
-		"axios": "^1.20.0",
+		"axios": "^1.22.0",
 		"jimp": "^1.6.0",
 		"numeral": "^2.0.6"
 	},
